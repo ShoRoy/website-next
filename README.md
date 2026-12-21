@@ -27,7 +27,6 @@ styles/                 # theme: common.scss (shared rules, fonts), light.scss, 
 _partials/              # title-block.html (label line, title, summary)
 styles.css              # previous stylesheet, no longer loaded; kept until every page is moved
 index.qmd               # home (opening with Fig. 0, featured works, selected pubs)
-home-b.qmd              # home variant: portrait at the end instead of beside the name
 research.qmd            # research-area narrative
 publications.qmd        # full publication list with profile strip
 cv.qmd                  # resume summary + PDF download link

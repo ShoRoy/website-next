@@ -104,7 +104,7 @@ main ul p, main ol p { text-align: inherit; }
 main ul, main ol, figcaption, .label-line, .lead,
 h1, h2, h3, h4,
 .work-summary, .pub-title, .pub-authors, .pub-venue, .pub-note, .pub-year,
-.column-margin p, .aside p, .link-row, .closing p {
+.column-margin p, .aside p, .link-row, .actions {
   text-align: left;
   hyphens: none;
   -webkit-hyphens: none;
@@ -225,24 +225,6 @@ h2.section-head::before {
   object-fit: cover;
   margin-bottom: 24px;
 }
-.closing {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  border-top: 1px solid var(--rule);
-  padding-top: 48px;
-  margin-top: 64px;
-}
-.closing-portrait {
-  width: 160px;
-  height: auto;
-  border: 1px solid var(--rule);
-}
-@media (max-width: 780px) {
-  .closing { flex-direction: column; align-items: flex-start; }
-  .closing-portrait { width: 120px; }
-}
-
 .focus-list {
   list-style: none;
   padding: 0;
@@ -268,21 +250,21 @@ h2.section-head::before {
 
 /* ---------- 4. link row ---------- */
 
-.link-row {
+.link-row, .actions {
   font-family: var(--font-label);
   font-size: 13px;
   line-height: 1.4;
 }
-.link-row a {
+.link-row a, .actions a {
   display: inline-block;
   padding: 2px 2px;
   text-decoration: underline;
 }
 @media (pointer: coarse) {
-  .link-row a { padding: 13px 2px; }   /* 44px tap targets on touch screens */
+  .link-row a, .actions a { padding: 13px 2px; }   /* 44px tap targets on touch screens */
 }
 .pub-body .link-row, .work-body .link-row { margin: 4px 0 0; }
-.link-row a + a::before {
+.link-row a + a::before, .actions a + a::before {
   content: "·";
   display: inline-block;
   margin: 0 0.6em 0 0.4em;
@@ -474,10 +456,23 @@ table tbody tr:last-child th, table tbody tr:last-child td {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.card, .grid, .hero, .feature, .focus-strip {
-  padding: 16px;
-  margin-bottom: 16px;
+/* Old markup on pages not yet moved (cv, contact): Bootstrap's own .grid is a
+   12-column CSS grid and .card a bordered box, which squeezed each card into one
+   column. Stack the cards as plain entries with a hairline between them. */
+main .grid { display: block; margin: 16px 0 24px; }
+main .grid > .card {
+  display: block;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid var(--rule);
+  padding: 20px 0;
+  margin: 0;
+  color: inherit;
 }
+main .grid > .card:first-child { border-top: 0; padding-top: 4px; }
+main .grid > .card > h3:first-child { margin-top: 0; }
+.hero, .feature, .focus-strip { margin-bottom: 16px; }
 
 /* ---------- phone (< 780px) ---------- */
 
