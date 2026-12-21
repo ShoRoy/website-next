@@ -1,21 +1,12 @@
 ---
 title: "Physics-Aware ML: D-PARC Co-Architecture and DNS Benchmarks"
 summary: "Co-architecting D-PARC physics-aware neural operators and curating DNS ground truth for physics-consistent evaluation of PARC-family surrogates."
+label: "Neural operators · Physics-consistency benchmarks"
 ---
 
-::: {.figure-pair .equal}
-::: {.wide-media}
-![](../assets/dparc-fig5-architecture.jpg){fig-alt="Schematic of the D-PARC architecture. Physical fields on a fixed Eulerian grid feed into the recurrent neural network at top. A separate feature branch produces per-pixel sampling offsets that move convolution kernel elements off the regular grid (the 'Lagrangian Transport' middle row), and bilinear interpolation projects the result back onto a structured Eulerian grid for the next timestep."}
-<div class="caption">Figure 5 from Beerman, **Roy**, et al. (2026): D-PARC's hybrid Lagrangian&ndash;Eulerian flow. Physical fields enter on a fixed Eulerian grid (a); the recurrent network (b) produces per-pixel offset fields that displace convolution kernels from their regular positions and let them sample at adaptive locations across the domain ("Lagrangian Transport"); bilinear interpolation projects the result back onto the structured Eulerian grid (e) for the next timestep (f). The grid stays as the computational scaffold &mdash; the kernels do the adaptive work.</div>
-:::
-
-::: {.wide-media}
-![](../assets/dparc-fig2-kernel-adaptation.jpg){fig-alt="D-PARC kernel adaptation visualized across three locations in a shocked HMX energetic-material simulation. Top: strain-rate magnitude field at three timesteps with three sampled locations marked, alongside a conventional 3x3 convolution kernel for reference. Bottom: zoomed strain-rate field at each location (left half) and the corresponding deformed-kernel configurations (right half). Kernels at the shock front expand substantially; kernels in low-strain regions remain compact."}
-<div class="caption">Figure 2 from Beerman, **Roy**, et al. (2026): D-PARC's "active filtration" in action on the energetic-material problem. **Top (a, c):** strain-rate field at three timesteps with three sampled locations marked; conventional 3&times;3 kernel shown for reference. **Bottom (b, d):** zoomed strain (left) and corresponding deformed-kernel configurations (right) at each location across the same three timesteps. Kernels expand substantially at the shock front (middle row, Loc 153,46 at t = 1.87 ns) and stay compact in the low-strain region (top row) &mdash; emergent behavior, not hard-coded.</div>
-:::
-:::
-
+::: {.column-margin}
 **Role:** Co-architected D-PARC (Beerman, **Roy**, Udaykumar, Baek, 2026); simulation-side lead for the UVA (Baek group) collaboration on DNS curation and physics-consistency benchmarks.
+:::
 
 ## Problem
 
@@ -29,6 +20,10 @@ My contribution to PARC-family research sits in two pillars.
 
 **DNS benchmarks and physics-consistent evaluation.** As the simulation-side lead for the University of Virginia (Baek group) collaboration, I curate ground-truth DNS databases across canonical flow problems (Burgers, Navier&ndash;Stokes) and energetic-material regimes, select simulation parameters to maximize physical coverage, and define the evaluation protocols used to score both PARC and D-PARC. In parallel, I build data-driven surrogates and closure relations that link mesoscale hotspot metrics to macroscale continuum predictions.
 
+::: {.column-page}
+![Figure 5 from Beerman, **Roy**, et al. (2026): D-PARC's hybrid Lagrangian&ndash;Eulerian flow. Physical fields enter on a fixed Eulerian grid (a); the recurrent network (b) produces per-pixel offset fields that displace convolution kernels from their regular positions and let them sample at adaptive locations across the domain ("Lagrangian Transport"); bilinear interpolation projects the result back onto the structured Eulerian grid (e) for the next timestep (f). The grid stays as the computational scaffold &mdash; the kernels do the adaptive work.](../assets/dparc-fig5-architecture.jpg){fig-alt="Schematic of the D-PARC architecture. Physical fields on a fixed Eulerian grid feed into the recurrent neural network at top. A separate feature branch produces per-pixel sampling offsets that move convolution kernel elements off the regular grid (the 'Lagrangian Transport' middle row), and bilinear interpolation projects the result back onto a structured Eulerian grid for the next timestep."}
+:::
+
 ## Scale and Constraints
 
 - DNS data spanning canonical flows and microstructure-resolved shock-initiation regimes.
@@ -40,6 +35,10 @@ My contribution to PARC-family research sits in two pillars.
 ## Validation
 
 Models are scored against held-out DNS using metrics chosen to fail loudly when physics is violated: field-level RMSE on velocity / pressure / temperature, spatial-overlap measures (IoU, Dice) on hotspot geometry, an IoU-weighted RMSE that penalizes joint mis-localization and thermal error, and Effective Receptive Field analysis that diagnoses where each model actually draws information from. The goal is to distinguish architectural wins from parameter-count wins.
+
+::: {.column-page}
+![Figure 2 from Beerman, **Roy**, et al. (2026): D-PARC's "active filtration" in action on the energetic-material problem. **Top (a, c):** strain-rate field at three timesteps with three sampled locations marked; conventional 3&times;3 kernel shown for reference. **Bottom (b, d):** zoomed strain (left) and corresponding deformed-kernel configurations (right) at each location across the same three timesteps. Kernels expand substantially at the shock front (middle row, Loc 153,46 at t = 1.87 ns) and stay compact in the low-strain region (top row) &mdash; emergent behavior, not hard-coded.](../assets/dparc-fig2-kernel-adaptation.jpg){fig-alt="D-PARC kernel adaptation visualized across three locations in a shocked HMX energetic-material simulation. Top: strain-rate magnitude field at three timesteps with three sampled locations marked, alongside a conventional 3x3 convolution kernel for reference. Bottom: zoomed strain-rate field at each location (left half) and the corresponding deformed-kernel configurations (right half). Kernels at the shock front expand substantially; kernels in low-strain regions remain compact."}
+:::
 
 ## Forward thread
 

@@ -23,8 +23,11 @@ Output lives in `_site/` and is git-ignored.
 
 ```
 _quarto.yml             # site config, navbar, theme, metadata
-styles.css              # typography, hero, focus-strip, cards
-index.qmd               # home (hero, feature, featured projects, selected pubs)
+styles/                 # theme: common.scss (shared rules, fonts), light.scss, dark.scss
+_partials/              # title-block.html (label line, title, summary)
+styles.css              # previous stylesheet, no longer loaded; kept until every page is moved
+index.qmd               # home (opening with Fig. 0, featured works, selected pubs)
+home-b.qmd              # home variant: portrait at the end instead of beside the name
 research.qmd            # research-area narrative
 publications.qmd        # full publication list with profile strip
 cv.qmd                  # resume summary + PDF download link
@@ -36,6 +39,10 @@ projects/
   heds.qmd              # HEDS framework case study
   physics-aware-ml.qmd  # PARC / D-PARC benchmarks case study
 assets/
+  fonts/                # Literata and IBM Plex Mono (woff2, OFL licences)
+  motif.js              # Fig. 0, the live interface figure on the home page
+  wordmark.svg          # navbar name as paths (light; wordmark-dark.svg for dark)
+  thumbs/, posters/     # work-list thumbnails and video poster frames
   headshot.jpg
   shock-pore-collapse.gif
   Shobhan_Roy_Resume.pdf  # downloadable resume (replace as needed)

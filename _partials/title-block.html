@@ -1,0 +1,15 @@
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+$if(label)$
+<p class="label-line">$label$</p>
+$endif$
+$if(title)$
+<h1 class="title">$title$</h1>
+$endif$
+</div>
+$if(summary)$
+<div><p class="lead page-summary">$summary$</p></div>
+$elseif(description)$
+<div><p class="lead page-summary">$description$</p></div>
+$endif$
+</header>

@@ -5,56 +5,61 @@ description: "Selected computational physics, HPC, and scientific machine learni
 
 Each case study follows the practical arc a technical reader usually wants: problem, approach, scale, validation, and artifact.
 
-::: {.grid}
-::: {.card}
-### Physics-aware ML benchmarks
-
-Deformable convolutions in D-PARC, where 19.7M parameters beat a 243.5M-parameter baseline, and pass/fail physics benchmarks for neural surrogates.
-
-*Neural operators &middot; Physics-consistency benchmarks*
-
-[Open project](physics-aware-ml.qmd)
-:::
-
-::: {.card}
-### SCIMITAR3D solver development
-
-Sharp-interface, multi-material reactive-flow framework. WENO + ghost-fluid integration cuts the grid-refinement overhead for equivalent accuracy by roughly 2.5&ndash;3&times;.
-
-*Numerical methods &middot; Multi-material solver*
-
-[Open project](scimitar3d.qmd)
-:::
-
-::: {.card}
-### Production HPC campaigns
-
-Microstructure-resolved mesoscale simulations on DoD HPC systems &mdash; 140M cells, 7,000 cores, ~2.8M CPU-hours per campaign &mdash; sized so hotspot statistics actually converge.
-
-*Production simulation &middot; Shock-to-detonation*
-
-[Open project](hpc-dns-campaigns.qmd)
-:::
-
-::: {.card}
-### HEDS framework
-
-Diffusion / U-Net / CycleGAN microstructure generation paired with high-fidelity simulation to study damage&ndash;sensitivity behavior under shock loading.
-
-*Generative ML &middot; Mechanics surrogate*
-
-[Open project](heds.qmd)
-:::
-:::
+```{=html}
+<ol class="work-list">
+  <li class="work-entry">
+    <div class="work-num">01</div>
+    <div class="work-body">
+      <p class="label-line">Neural operators &middot; Physics-consistency benchmarks</p>
+      <h3 class="work-title"><a href="physics-aware-ml.html">Physics-aware ML benchmarks</a></h3>
+      <p class="work-summary">Deformable convolutions in D-PARC, where 19.7M parameters beat a 243.5M-parameter baseline, and pass/fail physics benchmarks for neural surrogates.</p>
+      <p class="link-row"><a href="physics-aware-ml.html">Open project</a></p>
+    </div>
+    <a class="work-thumb" href="physics-aware-ml.html" tabindex="-1" aria-hidden="true"><img src="../assets/thumbs/dparc.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">02</div>
+    <div class="work-body">
+      <p class="label-line">Numerical methods &middot; Multi-material solver</p>
+      <h3 class="work-title"><a href="scimitar3d.html">SCIMITAR3D solver development</a></h3>
+      <p class="work-summary">Sharp-interface, multi-material reactive-flow framework. WENO + ghost-fluid integration cuts the grid-refinement overhead for equivalent accuracy by roughly 2.5&ndash;3&times;.</p>
+      <p class="link-row"><a href="scimitar3d.html">Open project</a></p>
+    </div>
+    <a class="work-thumb" href="scimitar3d.html" tabindex="-1" aria-hidden="true"><img src="../assets/thumbs/scimitar3d.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">03</div>
+    <div class="work-body">
+      <p class="label-line">Production simulation &middot; Shock-to-detonation</p>
+      <h3 class="work-title"><a href="hpc-dns-campaigns.html">Production HPC campaigns</a></h3>
+      <p class="work-summary">Microstructure-resolved mesoscale simulations on DoD HPC systems &mdash; 140M cells, 7,000 cores, ~2.8M CPU-hours per campaign &mdash; sized so hotspot statistics actually converge.</p>
+      <p class="link-row"><a href="hpc-dns-campaigns.html">Open project</a></p>
+    </div>
+    <a class="work-thumb" href="hpc-dns-campaigns.html" tabindex="-1" aria-hidden="true"><img src="../assets/thumbs/hpc.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">04</div>
+    <div class="work-body">
+      <p class="label-line">Generative ML &middot; Mechanics surrogate</p>
+      <h3 class="work-title"><a href="heds.html">HEDS framework</a></h3>
+      <p class="work-summary">Diffusion / U-Net / CycleGAN microstructure generation paired with high-fidelity simulation to study damage&ndash;sensitivity behavior under shock loading.</p>
+      <p class="link-row"><a href="heds.html">Open project</a></p>
+    </div>
+    <a class="work-thumb" href="heds.html" tabindex="-1" aria-hidden="true"><img src="../assets/thumbs/heds.jpg" alt="" width="160" height="100"></a>
+  </li>
+</ol>
+```
 
 ## Tools and stack
 
-::: {.focus-strip}
-<div>Fortran 90 / C++ / Python</div>
-<div>MPI &middot; Slurm / PBS &middot; DoD HPC</div>
-<div>PyTorch &middot; PARCtorch &middot; TensorFlow</div>
-<div>ParaView &middot; Tecplot &middot; MATLAB</div>
-:::
+```{=html}
+<ul class="focus-list">
+  <li>Fortran 90 / C++ / Python</li>
+  <li>MPI &middot; Slurm / PBS &middot; DoD HPC</li>
+  <li>PyTorch &middot; PARCtorch &middot; TensorFlow</li>
+  <li>ParaView &middot; Tecplot &middot; MATLAB</li>
+</ul>
+```
 
 ## See also
 

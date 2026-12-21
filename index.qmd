@@ -4,115 +4,145 @@ description: "Computational scientist and SciML researcher working on multi-phys
 image: assets/og-card.png
 ---
 
-::: {.hero}
-::: {}
-<div class="eyebrow">IIHR&mdash;Hydroscience &amp; Engineering, University of Iowa</div>
-
 ```{=html}
-<h1 class="hero-name" aria-label="Site header">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11756 2400" aria-hidden="true" focusable="false">
-  <g transform="translate(0,1974) scale(1,-1)">
-    <path d="M931 1183Q919 1162 905.5 1152.5Q892 1143 872 1143Q851 1143 826.5 1158.5Q802 1174 768.0 1193.0Q734 1212 688.5 1227.5Q643 1243 581 1243Q525 1243 483.0 1229.5Q441 1216 412.5 1192.0Q384 1168 370.0 1134.5Q356 1101 356 1061Q356 1010 384.5 976.0Q413 942 460.0 918.0Q507 894 567.0 875.0Q627 856 690.0 834.5Q753 813 813.0 784.5Q873 756 920.0 712.5Q967 669 995.5 606.0Q1024 543 1024 453Q1024 355 990.5 269.5Q957 184 892.5 120.5Q828 57 735.0 20.5Q642 -16 522 -16Q453 -16 386.0 -2.5Q319 11 257.5 36.0Q196 61 142.0 96.0Q88 131 46 174L125 303Q135 317 151.0 326.5Q167 336 185 336Q210 336 239.0 315.5Q268 295 308.0 270.0Q348 245 401.5 224.5Q455 204 530 204Q645 204 708.0 258.5Q771 313 771 415Q771 472 742.5 508.0Q714 544 667.0 568.5Q620 593 560.0 610.0Q500 627 438.0 647.0Q376 667 316.0 695.0Q256 723 209.0 768.0Q162 813 133.5 880.5Q105 948 105 1047Q105 1126 136.5 1201.0Q168 1276 228.0 1334.0Q288 1392 376.0 1427.0Q464 1462 578 1462Q706 1462 814.0 1422.0Q922 1382 998 1310ZM1466 916Q1526 972 1598.0 1007.0Q1670 1042 1767 1042Q1851 1042 1916.0 1013.5Q1981 985 2024.5 933.5Q2068 882 2090.5 810.5Q2113 739 2113 653V0H1866V653Q1866 747 1823.0 798.5Q1780 850 1692 850Q1628 850 1572.0 821.0Q1516 792 1466 742V0H1219V1486H1466ZM2801 1042Q2915 1042 3008.5 1005.0Q3102 968 3168.5 900.0Q3235 832 3271.0 734.0Q3307 636 3307 515Q3307 393 3271.0 295.0Q3235 197 3168.5 128.0Q3102 59 3008.5 22.0Q2915 -15 2801 -15Q2686 -15 2592.0 22.0Q2498 59 2431.5 128.0Q2365 197 2328.5 295.0Q2292 393 2292 515Q2292 636 2328.5 734.0Q2365 832 2431.5 900.0Q2498 968 2592.0 1005.0Q2686 1042 2801 1042ZM2801 175Q2929 175 2990.5 261.0Q3052 347 3052 513Q3052 679 2990.5 766.0Q2929 853 2801 853Q2671 853 2608.5 765.5Q2546 678 2546 513Q2546 348 2608.5 261.5Q2671 175 2801 175ZM3743 266Q3785 215 3834.5 194.0Q3884 173 3939 173Q3996 173 4041.5 193.5Q4087 214 4119.0 257.5Q4151 301 4168.0 368.5Q4185 436 4185 530Q4185 699 4129.0 774.5Q4073 850 3968 850Q3897 850 3844.0 817.5Q3791 785 3743 726ZM3743 900Q3805 965 3880.5 1003.5Q3956 1042 4053 1042Q4142 1042 4213.5 1007.0Q4285 972 4335.5 906.5Q4386 841 4413.0 748.0Q4440 655 4440 539Q4440 414 4409.0 312.0Q4378 210 4320.5 137.5Q4263 65 4182.0 25.0Q4101 -15 4002 -15Q3954 -15 3915.0 -5.5Q3876 4 3843.0 21.0Q3810 38 3782.5 62.5Q3755 87 3730 117L3719 48Q3713 22 3698.5 11.0Q3684 0 3659 0H3496V1486H3743ZM4878 916Q4938 972 5010.0 1007.0Q5082 1042 5179 1042Q5263 1042 5328.0 1013.5Q5393 985 5436.5 933.5Q5480 882 5502.5 810.5Q5525 739 5525 653V0H5278V653Q5278 747 5235.0 798.5Q5192 850 5104 850Q5040 850 4984.0 821.0Q4928 792 4878 742V0H4631V1486H4878ZM6301 438Q6194 433 6121.0 419.5Q6048 406 6004.0 385.0Q5960 364 5941.0 336.0Q5922 308 5922 275Q5922 210 5960.5 182.0Q5999 154 6061 154Q6137 154 6192.5 181.5Q6248 209 6301 265ZM5735 883Q5912 1045 6161 1045Q6251 1045 6322.0 1015.5Q6393 986 6442.0 933.5Q6491 881 6516.5 808.0Q6542 735 6542 648V0H6430Q6395 0 6376.0 10.5Q6357 21 6346 53L6324 127Q6285 92 6248.0 65.5Q6211 39 6171.0 21.0Q6131 3 6085.5 -6.5Q6040 -16 5985 -16Q5920 -16 5865.0 1.5Q5810 19 5770.0 54.0Q5730 89 5708.0 141.0Q5686 193 5686 262Q5686 301 5699.0 339.5Q5712 378 5741.5 413.0Q5771 448 5818.0 479.0Q5865 510 5933.5 533.0Q6002 556 6093.0 570.5Q6184 585 6301 588V648Q6301 751 6257.0 800.5Q6213 850 6130 850Q6070 850 6030.5 836.0Q5991 822 5961.0 804.5Q5931 787 5906.5 773.0Q5882 759 5852 759Q5826 759 5808.0 772.5Q5790 786 5779 804ZM7005 900Q7036 931 7070.5 957.5Q7105 984 7143.5 1002.5Q7182 1021 7226.0 1031.5Q7270 1042 7322 1042Q7406 1042 7471.0 1013.5Q7536 985 7579.5 933.5Q7623 882 7645.5 810.5Q7668 739 7668 653V0H7421V653Q7421 747 7378.0 798.5Q7335 850 7247 850Q7183 850 7127.0 821.0Q7071 792 7021 742V0H6774V1026H6925Q6973 1026 6988 981ZM8864 758Q8940 758 8996.5 777.0Q9053 796 9089.5 829.5Q9126 863 9144.0 909.0Q9162 955 9162 1010Q9162 1120 9089.5 1179.0Q9017 1238 8868 1238H8696V758ZM9556 0H9313Q9244 0 9213 54L8909 517Q8892 543 8871.5 554.0Q8851 565 8811 565H8696V0H8427V1446H8868Q9015 1446 9120.5 1415.5Q9226 1385 9293.5 1330.0Q9361 1275 9393.0 1198.5Q9425 1122 9425 1030Q9425 957 9403.5 892.0Q9382 827 9341.5 774.0Q9301 721 9241.5 681.0Q9182 641 9106 618Q9132 603 9154.0 582.5Q9176 562 9194 534ZM10128 1042Q10242 1042 10335.5 1005.0Q10429 968 10495.5 900.0Q10562 832 10598.0 734.0Q10634 636 10634 515Q10634 393 10598.0 295.0Q10562 197 10495.5 128.0Q10429 59 10335.5 22.0Q10242 -15 10128 -15Q10013 -15 9919.0 22.0Q9825 59 9758.5 128.0Q9692 197 9655.5 295.0Q9619 393 9619 515Q9619 636 9655.5 734.0Q9692 832 9758.5 900.0Q9825 968 9919.0 1005.0Q10013 1042 10128 1042ZM10128 175Q10256 175 10317.5 261.0Q10379 347 10379 513Q10379 679 10317.5 766.0Q10256 853 10128 853Q9998 853 9935.5 765.5Q9873 678 9873 513Q9873 348 9935.5 261.5Q9998 175 10128 175ZM11755 1026 11196 -282Q11185 -308 11167.5 -321.5Q11150 -335 11114 -335H10930L11122 77L10707 1026H10924Q10953 1026 10969.5 1012.0Q10986 998 10994 980L11212 448Q11223 421 11230.5 394.0Q11238 367 11245 339Q11254 367 11263.0 394.5Q11272 422 11283 449L11489 980Q11497 1000 11515.5 1013.0Q11534 1026 11557 1026Z" fill="currentColor"/>
+<section class="opening column-screen-inset">
+  <div class="opening-text">
+    <img class="opening-portrait" src="assets/headshot-480.jpg" alt="Professional headshot" width="96" height="96">
+    <p class="label-line">IIHR&mdash;Hydroscience &amp; Engineering, University of Iowa</p>
+    <h1 class="opening-name" aria-label="Site header">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 0 6109 996" aria-hidden="true" focusable="false">
+  <g transform="translate(0,766) scale(1,-1)">
+    <path d="M296 -14Q238 -14 190 6Q143 25 103 53L90 -6H76L56 220L70 223Q82 167 106 126Q129 84 160 56Q190 29 224 16Q259 2 293 2Q342 2 376 20Q410 39 428 72Q446 104 446 145Q446 197 428 232Q409 268 372 292Q334 317 276 335Q219 353 180 375Q141 397 117 424Q93 450 82 482Q71 513 71 551Q71 586 82 616Q93 645 113 668Q133 692 161 709Q189 726 223 735Q257 744 295 744Q343 744 386 726Q428 707 456 682L469 744H483L507 517L492 515Q477 587 449 634Q421 682 383 706Q345 729 298 729Q230 729 194 689Q159 649 159 592Q159 549 176 520Q193 491 229 470Q265 448 323 428Q378 409 418 387Q458 365 484 338Q509 312 522 280Q534 249 534 210Q534 163 516 122Q497 82 464 51Q431 20 388 3Q345 -14 296 -14ZM635 0V12L683 18Q699 20 704 30Q709 40 709 66V685Q709 721 703 734Q697 746 675 747L625 751L626 761L795 766L802 761V421H803Q826 474 871 500Q916 527 969 527Q1020 527 1054 508Q1088 488 1106 450Q1123 412 1123 356V58Q1123 36 1129 28Q1135 19 1154 17L1201 12V0H956V11L1000 16Q1019 18 1024 27Q1030 36 1030 58V360Q1030 407 1022 436Q1013 464 992 476Q971 489 933 489Q896 489 866 472Q836 455 819 424Q802 393 802 351V62Q802 40 807 30Q812 21 827 19L880 11V0ZM1507 -14Q1435 -14 1382 18Q1328 49 1298 107Q1269 165 1269 245Q1269 333 1300 396Q1331 459 1388 493Q1444 527 1521 527Q1591 527 1643 496Q1695 464 1724 406Q1753 349 1753 270Q1753 183 1722 120Q1692 56 1636 21Q1581 -14 1507 -14ZM1524 4Q1565 4 1594 28Q1622 52 1636 105Q1651 158 1651 245Q1651 314 1641 364Q1631 414 1612 446Q1592 478 1564 494Q1537 509 1502 509Q1460 509 1430 486Q1401 463 1386 412Q1370 360 1370 274Q1370 180 1390 120Q1409 60 1444 32Q1478 4 1524 4ZM1900 -14 1890 -9V685Q1890 717 1886 731Q1881 745 1853 747L1806 751L1807 761L1976 766L1983 761V434H1984Q2002 470 2027 490Q2052 510 2082 518Q2112 527 2144 527Q2207 527 2253 500Q2299 472 2324 417Q2349 362 2349 278Q2349 187 2320 122Q2292 56 2238 21Q2184 -14 2106 -14Q2068 -14 2030 -2Q1991 9 1964 28ZM2104 3Q2148 3 2181 26Q2214 48 2232 104Q2250 159 2250 257Q2250 342 2235 394Q2220 445 2189 468Q2158 492 2111 492Q2074 492 2045 476Q2016 460 2000 428Q1983 397 1983 351V52Q2005 32 2036 18Q2066 3 2104 3ZM2434 0V12L2482 18Q2498 20 2503 30Q2508 40 2508 66V685Q2508 721 2502 734Q2496 746 2474 747L2424 751L2425 761L2594 766L2601 761V421H2602Q2625 474 2670 500Q2715 527 2768 527Q2819 527 2853 508Q2887 488 2904 450Q2922 412 2922 356V58Q2922 36 2928 28Q2934 19 2953 17L3000 12V0H2755V11L2799 16Q2818 18 2824 27Q2829 36 2829 58V360Q2829 407 2820 436Q2812 464 2791 476Q2770 489 2732 489Q2695 489 2665 472Q2635 455 2618 424Q2601 393 2601 351V62Q2601 40 2606 30Q2611 21 2626 19L2679 11V0ZM3219 -14Q3153 -14 3116 22Q3080 57 3080 121Q3080 171 3106 204Q3132 236 3194 254Q3255 272 3361 276V398Q3361 439 3350 464Q3340 489 3318 500Q3296 512 3261 512Q3227 512 3194 502Q3162 491 3145 474Q3163 454 3173 438Q3183 423 3188 412Q3192 401 3192 392Q3192 375 3178 362Q3163 348 3137 348Q3110 348 3096 362Q3082 376 3082 401Q3082 433 3108 462Q3134 491 3177 509Q3220 527 3269 527Q3332 527 3373 508Q3414 488 3434 448Q3454 408 3454 347V77Q3454 49 3466 38Q3479 26 3498 26Q3510 26 3523 30Q3536 33 3549 40L3554 33Q3531 6 3507 -4Q3483 -14 3459 -14Q3414 -14 3392 10Q3370 35 3366 84Q3349 47 3328 26Q3306 4 3280 -5Q3253 -14 3219 -14ZM3261 25Q3291 25 3314 40Q3336 54 3348 80Q3361 105 3361 138V262Q3294 261 3254 249Q3213 237 3195 209Q3177 181 3177 132Q3177 81 3198 53Q3220 25 3261 25ZM3592 0V12L3640 18Q3656 20 3661 30Q3666 40 3666 66V433Q3666 468 3660 481Q3654 494 3632 495L3582 499L3583 509L3752 518L3757 513L3756 415H3757Q3780 471 3826 499Q3873 527 3926 527Q3977 527 4011 508Q4045 488 4062 450Q4080 412 4080 356V58Q4080 36 4086 28Q4092 19 4111 17L4158 12V0H3913V11L3957 16Q3976 18 3982 27Q3987 36 3987 58V360Q3987 407 3978 436Q3970 464 3949 476Q3928 489 3890 489Q3853 489 3823 472Q3793 455 3776 424Q3759 393 3759 351V62Q3759 40 3764 30Q3769 21 3784 19L3837 11V0ZM4982 -14Q4947 -14 4921 -2Q4895 9 4874 37Q4854 65 4833 114L4785 229Q4765 278 4751 306Q4737 333 4720 344Q4704 356 4675 356Q4662 356 4651 356Q4640 356 4630 355V65Q4630 39 4638 28Q4645 16 4667 15L4737 12V0H4442V12L4500 16Q4519 18 4525 28Q4531 39 4531 67V668Q4531 693 4524 704Q4518 714 4498 715L4442 718V730H4693Q4759 730 4810 720Q4860 709 4894 687Q4927 665 4944 632Q4962 598 4962 552Q4962 523 4953 497Q4944 471 4926 448Q4909 426 4882 408Q4856 391 4821 378Q4786 366 4743 361V358Q4800 347 4836 315Q4871 283 4887 244L4925 153Q4939 119 4952 89Q4966 59 4984 40Q5001 21 5028 21Q5043 21 5055 24Q5067 26 5077 33L5083 26Q5062 6 5037 -4Q5012 -14 4982 -14ZM4686 374Q4740 374 4778 394Q4815 414 4835 452Q4855 489 4855 540Q4855 601 4837 639Q4819 677 4782 696Q4745 714 4686 714H4630V375Q4649 374 4662 374Q4676 374 4686 374ZM5344 -14Q5272 -14 5218 18Q5165 49 5136 107Q5106 165 5106 245Q5106 333 5137 396Q5168 459 5224 493Q5281 527 5358 527Q5428 527 5480 496Q5532 464 5561 406Q5590 349 5590 270Q5590 183 5560 120Q5529 56 5474 21Q5418 -14 5344 -14ZM5361 4Q5402 4 5430 28Q5459 52 5474 105Q5488 158 5488 245Q5488 314 5478 364Q5468 414 5448 446Q5429 478 5402 494Q5374 509 5339 509Q5297 509 5268 486Q5238 463 5222 412Q5207 360 5207 274Q5207 180 5226 120Q5246 60 5280 32Q5315 4 5361 4ZM5721 -230Q5678 -230 5654 -209Q5629 -188 5629 -154Q5629 -130 5643 -112Q5657 -95 5685 -95Q5710 -95 5724 -108Q5739 -121 5739 -141Q5739 -151 5736 -166Q5734 -181 5726 -207Q5748 -208 5772 -200Q5795 -191 5821 -160Q5847 -128 5873 -61L5888 -23L5695 441Q5683 472 5675 482Q5667 491 5656 494L5623 503L5625 513H5860V502L5812 497Q5793 495 5788 484Q5783 473 5793 447L5932 99H5935L6065 444Q6076 472 6069 482Q6062 493 6040 497L6005 503L6006 513H6165V502L6132 496Q6116 492 6107 484Q6098 475 6087 444L5906 -39Q5884 -99 5862 -136Q5840 -174 5818 -194Q5796 -215 5772 -222Q5748 -230 5721 -230Z" fill="currentColor"/>
   </g>
 </svg>
-</h1>
+    </h1>
+    <p class="lead">Computational scientist working on multiphysics solvers, high-performance computing and physics-aware machine learning.</p>
+    <p class="intro">I build and validate simulation software at scale and connect it with machine learning. I come from more than ten years of hands-on scientific coding, developing and extending finite-volume solvers for CFD and for multiphysics, multicomponent flows. The largest campaigns I ran with them reached 140 million cells on 7,000 cores. Now I design the benchmarks that physics-aware neural surrogates must pass, port and scale our solver on GPUs, and build agentic workflows around simulation. The applications so far have been high-speed flows and material response under extreme loading, but the methods carry to other multiphysics problems.</p>
+    <p class="link-row"><a href="projects/index.html">View projects</a><a href="cv.html">Resume</a><a href="contact.html">Contact</a></p>
+    <ul class="focus-list">
+      <li>Multiphysics solver development</li>
+      <li>GPU &amp; high-performance computing</li>
+      <li>Physics-aware machine learning</li>
+      <li>Agentic workflows for simulation</li>
+      <li>Verification &amp; validation</li>
+    </ul>
+  </div>
+  <figure class="motif-figure">
+    <div class="motif-frame"><canvas class="motif-canvas" aria-hidden="true"></canvas></div>
+    <figcaption><strong>Fig. 0.</strong> A circle carried by a reversing vortex and returned to its start, a standard test for interface-tracking methods.</figcaption>
+  </figure>
+</section>
 ```
 
-<p class="hero-tagline">Computational scientist working on multiphysics solvers, high-performance computing and physics-aware machine learning.</p>
+## Featured Works {.section-head number="01"}
 
-<p class="dek dek-justified">I build and validate simulation software at scale and connect it with machine learning. I come from more than ten years of hands-on scientific coding, developing and extending finite-volume solvers for CFD and for multiphysics, multicomponent flows. The largest campaigns I ran with them reached 140 million cells on 7,000 cores. Now I design the benchmarks that physics-aware neural surrogates must pass, port and scale our solver on GPUs, and build agentic workflows around simulation. The applications so far have been high-speed flows and material response under extreme loading, but the methods carry to other multiphysics problems.</p>
+```{=html}
+<ol class="work-list">
+  <li class="work-entry">
+    <div class="work-num">01</div>
+    <div class="work-body">
+      <p class="label-line">Neural operators &middot; Physics-consistency benchmarks</p>
+      <h3 class="work-title"><a href="projects/physics-aware-ml.html">Physics-aware ML benchmarks</a></h3>
+      <p class="work-summary">Deformable convolutions in D-PARC, where 19.7M parameters beat a 243.5M-parameter baseline, and pass/fail physics benchmarks for neural surrogates.</p>
+      <p class="link-row"><a href="projects/physics-aware-ml.html">Read case study</a></p>
+    </div>
+    <a class="work-thumb" href="projects/physics-aware-ml.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/dparc.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">02</div>
+    <div class="work-body">
+      <p class="label-line">Numerical methods &middot; Multi-material solver</p>
+      <h3 class="work-title"><a href="projects/scimitar3d.html">SCIMITAR3D solver development</a></h3>
+      <p class="work-summary">Sharp-interface, multi-material reactive-flow framework. WENO + ghost-fluid integration cuts the grid-refinement overhead for equivalent accuracy by roughly 2.5&ndash;3&times;.</p>
+      <p class="link-row"><a href="projects/scimitar3d.html">Read case study</a></p>
+    </div>
+    <a class="work-thumb" href="projects/scimitar3d.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/scimitar3d.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">03</div>
+    <div class="work-body">
+      <p class="label-line">Production simulation &middot; Shock-to-detonation</p>
+      <h3 class="work-title"><a href="projects/hpc-dns-campaigns.html">Production HPC campaigns</a></h3>
+      <p class="work-summary">Microstructure-resolved mesoscale simulations on DoD HPC systems &mdash; 140M cells, 7,000 cores, ~2.8M CPU-hours per campaign.</p>
+      <p class="link-row"><a href="projects/hpc-dns-campaigns.html">Read case study</a></p>
+    </div>
+    <a class="work-thumb" href="projects/hpc-dns-campaigns.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/hpc.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">04</div>
+    <div class="work-body">
+      <p class="label-line">Generative ML &middot; Mechanics surrogate</p>
+      <h3 class="work-title"><a href="projects/heds.html">HEDS framework</a></h3>
+      <p class="work-summary">Diffusion / U-Net / CycleGAN microstructure generation paired with high-fidelity simulation to study damage&ndash;sensitivity behavior.</p>
+      <p class="link-row"><a href="projects/heds.html">Read case study</a></p>
+    </div>
+    <a class="work-thumb" href="projects/heds.html" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/heds.jpg" alt="" width="160" height="100"></a>
+  </li>
+  <li class="work-entry">
+    <div class="work-num">05</div>
+    <div class="work-body">
+      <h3 class="work-title"><a href="research.html#three-minute-primer">Three-minute talk</a></h3>
+      <p class="work-summary">UIowa 3MT finalist (2024): how two materials &ndash; same chemical composition, different microscale structure &ndash; can respond very differently to dynamic loading.</p>
+      <p class="link-row"><a href="research.html#three-minute-primer">Watch talk</a></p>
+    </div>
+    <a class="work-thumb" href="research.html#three-minute-primer" tabindex="-1" aria-hidden="true"><img src="assets/thumbs/3mt.jpg" alt="Poster for the 2024 Three Minute Thesis talk." width="160" height="100"></a>
+  </li>
+</ol>
+```
 
-<div class="actions">
-  <a class="button primary" href="projects/index.qmd">View projects</a>
-  <a class="button" href="cv.qmd">Resume</a>
-  <a class="button" href="contact.qmd">Contact</a>
-</div>
-:::
-
-::: {}
-![](assets/headshot.jpg){.headshot fig-alt="Professional headshot"}
-:::
-:::
-
-::: {.focus-strip .focus-strip-5}
-<div>Multiphysics solver development</div>
-<div>GPU &amp; high-performance computing</div>
-<div>Physics-aware machine learning</div>
-<div>Agentic workflows for simulation</div>
-<div>Verification &amp; validation</div>
-:::
-
-::: {.feature}
-::: {}
-## From microstructure to continuum response
+## From microstructure to continuum response {.section-head number="02"}
 
 My work connects image-derived microstructures of energetic composites, sharp-interface mesoscale simulation, and physics-aware ML so that surrogate models can be evaluated on quantities that matter physically: pore collapse, hotspot formation, shear localization, shock propagation, damage evolution, and the resulting continuum response under extreme loading.
 
 The site highlights four threads: SCIMITAR3D solver development, production HPC campaigns on DoD systems, the HEDS microstructure-to-sensitivity framework, and physics-aware ML benchmarks for PARC / D-PARC neural surrogates.
 
 Current direction: designing an **agentic microstructure-to-prediction sub-pipeline** as part of a closed-loop materials-discovery framework &mdash; routing imaged and ML-generated microstructures through SCIMITAR3D or PARC-family predictors, with agentic AI orchestration across heterogeneous compute and provenance stores. See [Research](research.qmd) for the current-work detail.
-:::
 
-::: {}
 ```{=html}
-<video autoplay loop muted playsinline style="width: 100%; height: auto;" aria-label="Simulated temperature contours showing shock interaction with an HMX crystal-binder microstructure, pore collapse, and shear-band formation.">
-  <source src="assets/shock-pore-collapse.mp4" type="video/mp4">
-</video>
-<div class="caption">Simulation visual from PhD work: flyer-impact shock interaction with an HMX crystal in binder, pore collapse, and shear-band formation.</div>
+<figure class="plate">
+  <video controls preload="none" playsinline poster="assets/posters/shock-pore-collapse.jpg" aria-label="Simulated temperature contours showing shock interaction with an HMX crystal-binder microstructure, pore collapse, and shear-band formation.">
+    <source src="assets/shock-pore-collapse.mp4" type="video/mp4">
+  </video>
+  <figcaption>Simulation visual from PhD work: flyer-impact shock interaction with an HMX crystal in binder, pore collapse, and shear-band formation.</figcaption>
+</figure>
 ```
-:::
-:::
 
-## Featured Works
+## Selected Publications {.section-head number="03"}
 
-::: {.grid .grid-featured-works}
-::: {.card}
-### Physics-aware ML benchmarks
+```{=html}
+<ol class="pub-list">
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">Rethinking Network Depth: Physics-Aware Deformable Convolutions for Strategic Learning of Nonlinear Flow Dynamics</p>
+      <p class="pub-authors">Beerman, J.T., <strong>Roy, S.</strong>, Udaykumar, H.S., Baek, S.S.</p>
+      <p class="pub-venue"><em>APL Machine Learning</em> 4(4), 046104, 2026</p>
+      <p class="pub-note">Open access.</p>
+      <p class="link-row"><a href="https://doi.org/10.1063/5.0350030">doi:10.1063/5.0350030</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">High-Fidelity Simulations of Shock Initiation of an Energetic Crystal-Binder System Due to Flyer Impact</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Seshadri, P.K., Okafor, C., Johnson, B.P., &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>Shock Waves</em> 36(2), 2026</p>
+      <p class="link-row"><a href="https://doi.org/10.1007/s00193-025-01260-2">doi:10.1007/s00193-025-01260-2</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2025</div>
+    <div class="pub-body">
+      <p class="pub-title">Heterogeneous Energetic Material Damage Simulator (HEDS): A Deep Learning Approach to Simulate Damage-Sensitivity Linkages</p>
+      <p class="pub-authors">Fang, I., <strong>Roy, S.</strong>, Nguyen, P.C.H., Baek, S.S., Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>APL Machine Learning</em> 3(2), 2025</p>
+      <p class="link-row"><a href="https://doi.org/10.1063/5.0257683">doi:10.1063/5.0257683</a></p>
+    </div>
+  </li>
+</ol>
+<p class="link-row"><a href="publications.html">See full publication list</a></p>
+```
 
-Deformable convolutions in D-PARC, where 19.7M parameters beat a 243.5M-parameter baseline, and pass/fail physics benchmarks for neural surrogates.
-
-[Read case study](projects/physics-aware-ml.qmd)
-:::
-
-::: {.card}
-### SCIMITAR3D solver development
-
-Sharp-interface, multi-material reactive-flow framework. WENO + ghost-fluid integration cuts the grid-refinement overhead for equivalent accuracy by roughly 2.5&ndash;3&times;.
-
-[Read case study](projects/scimitar3d.qmd)
-:::
-
-::: {.card}
-### Production HPC campaigns
-
-Microstructure-resolved mesoscale simulations on DoD HPC systems &mdash; 140M cells, 7,000 cores, ~2.8M CPU-hours per campaign.
-
-[Read case study](projects/hpc-dns-campaigns.qmd)
-:::
-
-::: {.card}
-### HEDS framework
-
-Diffusion / U-Net / CycleGAN microstructure generation paired with high-fidelity simulation to study damage&ndash;sensitivity behavior.
-
-[Read case study](projects/heds.qmd)
-:::
-
-::: {.card .card-3mt}
-### Three-minute talk
-
-![Poster for the 2024 Three Minute Thesis talk.](assets/3MT_poster.jpg)
-
-UIowa 3MT finalist (2024): how two materials &ndash; same chemical composition, different microscale structure &ndash; can respond very differently to dynamic loading.
-
-[Watch talk](research.html#three-minute-primer)
-:::
-:::
-
-## Selected Publications
-
-- Beerman, J.T., **Roy, S.**, Udaykumar, H.S., Baek, S.S. - *Rethinking Network Depth: Physics-Aware Deformable Convolutions for Strategic Learning of Nonlinear Flow Dynamics*, **APL Machine Learning** 4(4), 046104, 2026. Open access. [doi:10.1063/5.0350030](https://doi.org/10.1063/5.0350030)
-- **Roy, S.**, Seshadri, P.K., Okafor, C., Johnson, B.P., & Udaykumar, H.S. - *High-Fidelity Simulations of Shock Initiation of an Energetic Crystal-Binder System Due to Flyer Impact*, **Shock Waves** 36(2), 2026. [doi:10.1007/s00193-025-01260-2](https://doi.org/10.1007/s00193-025-01260-2)
-- Fang, I., **Roy, S.**, Nguyen, P.C.H., Baek, S.S., Udaykumar, H.S. - *Heterogeneous Energetic Material Damage Simulator (HEDS): A Deep Learning Approach to Simulate Damage-Sensitivity Linkages*, **APL Machine Learning** 3(2), 2025. [doi:10.1063/5.0257683](https://doi.org/10.1063/5.0257683)
-
-[See full publication list](publications.qmd)
+```{=html}
+<script src="assets/motif.js" defer></script>
+```

@@ -1,0 +1,20 @@
+/*-- scss:defaults --*/
+$body-bg: #F5F2EA;
+$body-color: #1C1B19;
+$link-color: #1F4E8C;
+$navbar-bg: #F5F2EA;
+$navbar-fg: #1C1B19;
+$headings-color: #1C1B19;
+$font-family-sans-serif: "Literata", Georgia, "Times New Roman", serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+$headings-font-family: "Literata", Georgia, "Times New Roman", serif;
+$border-color: #D9D4C7;
+
+/*-- scss:rules --*/
+:root {
+  --paper: #F5F2EA;
+  --ink: #1C1B19;
+  --muted: #5A5750;
+  --rule: #D9D4C7;
+  --accent: #1F4E8C;
+}

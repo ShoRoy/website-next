@@ -18,6 +18,12 @@ project:
     - "assets/Highres_crystal.jpg"
     - "assets/DNS_PBX.mp4"
     - "assets/shock-pore-collapse.mp4"
+    - "assets/headshot-480.jpg"
+    - "assets/wordmark.svg"
+    - "assets/wordmark-dark.svg"
+    - "assets/motif.js"
+    - "assets/thumbs/*"
+    - "assets/posters/*"
 
 website:
   title: "Computational scientist and SciML researcher · IIHR"
@@ -26,7 +32,11 @@ website:
   image: assets/og-card.png
   favicon: assets/favicon.png
   navbar:
-    title: "Home"
+    title: false
+    logo:
+      light: assets/wordmark.svg
+      dark: assets/wordmark-dark.svg
+    logo-alt: "Home"
     pinned: true
     left:
       - text: "Projects"
@@ -39,29 +49,33 @@ website:
         href: cv.qmd
       - text: "Contact"
         href: contact.qmd
-    right:
-      - icon: linkedin
-        href: https://www.linkedin.com/in/shobhan-roy
-        aria-label: LinkedIn
-      - icon: github
-        href: https://github.com/ShoRoy
-        aria-label: GitHub
-      - text: "Resume (PDF)"
-        href: assets/Resume.pdf
   page-footer:
     left: "Copyright 2026 S Roy"
+    center: "[LinkedIn](https://www.linkedin.com/in/shobhan-roy) · [GitHub](https://github.com/ShoRoy) · [Resume (PDF)](assets/Resume.pdf)"
     right: "Built with Quarto &middot; AI-assisted (Claude Code + VS Code Agent Mode)"
   open-graph: false
   twitter-card: false
   search: false
 
+crossref:
+  fig-title: "Fig."
+  title-delim: "."
+
 format:
   html:
-    theme: cosmo
-    css: styles.css
+    lang: en
+    theme:
+      light: [default, styles/common.scss, styles/light.scss]
+      dark: [default, styles/common.scss, styles/dark.scss]
+    respect-user-color-scheme: true
+    template-partials:
+      - _partials/title-block.html
     toc: false
     smooth-scroll: true
-    page-layout: full
+    page-layout: article
+    grid:
+      body-width: 680px
+      margin-width: 260px
     link-external-newwindow: true
     include-in-header:
       - text: |

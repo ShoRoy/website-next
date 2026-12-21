@@ -1,85 +1,122 @@
-"""Convert a text string into a single SVG path (no <text> elements).
+"""Draw a text string as SVG path data (no <text> element).
 
-Reads a TTF, lays out the requested text at the right size, and emits SVG
-path data so the rendered name has no literal text in the markup — only
-coordinate data.
+The rendered name then has no literal text in the markup, only coordinates.
+Reads a TTF (static or variable), sets the variable axes, applies the font's
+pair kerning, and writes one SVG.
 
-Run from the website root:
-    /home/shoroy/miniconda3/envs/website/bin/python scripts/text-to-svg-path.py
+Run from the website root, for example:
 
-Writes assets/hero-name.svg and prints the inline-ready snippet.
+    python3 scripts/text-to-svg-path.py --font Literata.ttf \
+        --axes opsz=72,wght=400 --out assets/name.svg
+    python3 scripts/text-to-svg-path.py --font Literata.ttf \
+        --axes opsz=24,wght=500 --fill "#1C1B19" --out assets/wordmark.svg
+
+The viewBox is the ink box of the text (top of the ascenders to the bottom
+of the descenders), so the drawing sits flush with its box; for Literata and
+"Shobhan Roy" the box height is about 0.98 of the font size. Coordinates are
+rounded to whole font units. Default fill is currentColor (for inline use);
+pass --fill for an SVG loaded as an image.
 """
 
+import argparse
+
+from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
+from fontTools.varLib.instancer import instantiateVariableFont
 
-TEXT = "Shobhan Roy"
-FONT_PATH = "/usr/share/fonts/truetype/lato/Lato-Bold.ttf"
-OUTPUT_SVG = "assets/hero-name.svg"
 
-# Target visual size matches the website's hero H1. The H1 uses
-# font-size: clamp(1.9rem, 3vw, 2.8rem). We render at a nominal upem
-# scale and let CSS scale the SVG to match the H1 height. The viewBox
-# height is set from the font's ascent/descent at the nominal size.
-NOMINAL_FONT_SIZE_PX = 60  # nominal — the SVG scales via CSS height clamp
+def pair_kerning(font):
+    """Return a function (left, right) -> x-advance adjustment from GPOS 'kern'."""
+    if "GPOS" not in font:
+        return lambda a, b: 0
+    gpos = font["GPOS"].table
+    lookup_ids = set()
+    for rec in gpos.FeatureList.FeatureRecord:
+        if rec.FeatureTag == "kern":
+            lookup_ids.update(rec.Feature.LookupListIndex)
+    subtables = []
+    for i in sorted(lookup_ids):
+        lookup = gpos.LookupList.Lookup[i]
+        for st in lookup.SubTable:
+            if lookup.LookupType == 9:
+                if st.ExtensionLookupType != 2:
+                    continue
+                st = st.ExtSubTable
+            elif lookup.LookupType != 2:
+                continue
+            subtables.append(st)
 
-font = TTFont(FONT_PATH)
-glyph_set = font.getGlyphSet()
-cmap = font.getBestCmap()
-units_per_em = font["head"].unitsPerEm
-hhea = font["hhea"]
-ascent = hhea.ascent
-descent = hhea.descent  # negative
+    def kern(left, right):
+        for st in subtables:
+            cov = st.Coverage.glyphs
+            if left not in cov:
+                continue
+            if st.Format == 1:
+                pair_set = st.PairSet[cov.index(left)]
+                for rec in pair_set.PairValueRecord:
+                    if rec.SecondGlyph == right:
+                        return getattr(rec.Value1, "XAdvance", 0) or 0
+            elif st.Format == 2:
+                c1 = st.ClassDef1.classDefs.get(left, 0)
+                c2 = st.ClassDef2.classDefs.get(right, 0)
+                rec = st.Class1Record[c1].Class2Record[c2]
+                value = getattr(rec.Value1, "XAdvance", 0) or 0
+                if value:
+                    return value
+        return 0
 
-scale = NOMINAL_FONT_SIZE_PX / units_per_em
+    return kern
 
-pen = SVGPathPen(glyph_set)
-x_cursor = 0
-for ch in TEXT:
-    if ch == " ":
-        # use the advance width of a space glyph
-        space_glyph = cmap.get(ord(" "), None)
-        if space_glyph is None:
-            x_cursor += int(units_per_em * 0.25)
-        else:
-            x_cursor += glyph_set[space_glyph].width
-        continue
-    glyph_name = cmap.get(ord(ch))
-    if glyph_name is None:
-        continue
-    glyph = glyph_set[glyph_name]
-    # SVGPathPen accumulates everything into one path. We need to offset
-    # each glyph horizontally; use a transformed pen via the pen protocol.
-    pen.moveTo  # touch — we'll instead use a transform via cu copy
-    # Simpler: serialize a temp pen per glyph and translate the path data
-    from fontTools.pens.transformPen import TransformPen
-    tpen = TransformPen(pen, (1, 0, 0, 1, x_cursor, 0))
-    glyph.draw(tpen)
-    x_cursor += glyph.width
 
-# Compute width / viewBox in font units, then scale to nominal px
-width_units = x_cursor
-height_units = ascent - descent  # ascent positive, descent negative
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--text", default="Shobhan Roy")
+    ap.add_argument("--font", required=True, help="path to a .ttf")
+    ap.add_argument("--axes", default="", help="e.g. opsz=72,wght=400")
+    ap.add_argument("--fill", default="currentColor")
+    ap.add_argument("--label", default="Site header", help="aria-label of the svg")
+    ap.add_argument("--out", required=True)
+    args = ap.parse_args()
 
-width_px = width_units * scale
-height_px = height_units * scale
+    font = TTFont(args.font)
+    if "fvar" in font and args.axes:
+        axes = {k: float(v) for k, v in (p.split("=") for p in args.axes.split(","))}
+        font = instantiateVariableFont(font, axes)
 
-# SVG uses y-down; fontTools paths come in font coords (y-up). Apply a
-# vertical flip so the glyphs render upright. Translate by ascent so the
-# baseline lands correctly.
-path_d = pen.getCommands()
+    glyph_set = font.getGlyphSet()
+    cmap = font.getBestCmap()
+    kern = pair_kerning(font)
 
-svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width_units} {height_units}" role="img" aria-label="Site header">
-  <g transform="translate(0,{ascent}) scale(1,-1)">
-    <path d="{path_d}" fill="currentColor"/>
-  </g>
-</svg>
-"""
+    pen = SVGPathPen(glyph_set, ntos=lambda v: "%d" % round(v))
+    bounds = BoundsPen(glyph_set)
+    x = 0
+    prev = None
+    for ch in args.text:
+        name = cmap.get(ord(ch))
+        if name is None:
+            continue
+        if prev is not None:
+            x += kern(prev, name)
+        glyph_set[name].draw(TransformPen(pen, (1, 0, 0, 1, x, 0)))
+        glyph_set[name].draw(TransformPen(bounds, (1, 0, 0, 1, x, 0)))
+        x += glyph_set[name].width
+        prev = name
 
-with open(OUTPUT_SVG, "w") as f:
-    f.write(svg)
+    x_min, y_min, x_max, y_max = (round(v) for v in bounds.bounds)
+    width, height = x_max - x_min, y_max - y_min
+    svg = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x_min} 0 {width} {height}" '
+        f'role="img" aria-label="{args.label}">\n'
+        f'  <g transform="translate(0,{y_max}) scale(1,-1)">\n'
+        f'    <path d="{pen.getCommands()}" fill="{args.fill}"/>\n'
+        f"  </g>\n</svg>\n"
+    )
+    with open(args.out, "w") as f:
+        f.write(svg)
+    print(f"{args.out}: viewBox {x_min} 0 {width} {height}, {len(svg)} bytes")
 
-print(f"Wrote {OUTPUT_SVG}")
-print(f"  viewBox: 0 0 {width_units} {height_units}")
-print(f"  nominal render: {width_px:.0f}x{height_px:.0f}px")
-print(f"  aspect ratio: {width_units/height_units:.3f}")
+
+if __name__ == "__main__":
+    main()

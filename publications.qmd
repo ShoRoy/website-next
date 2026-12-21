@@ -3,39 +3,172 @@ title: "Publications"
 description: "Peer-reviewed journals, proceedings, preprints, and selected presentations."
 ---
 
-<div class="profile-badges">
-  <a class="profile-badge" href="https://scholar.google.com/citations?user=bvv9o2cAAAAJ&hl=en" rel="noopener">Google Scholar &rarr;</a>
-  <a class="profile-badge" href="https://orcid.org/0000-0002-9361-5367" rel="noopener">ORCID &rarr;</a>
-  <a class="profile-badge" href="cv.html">Resume &rarr;</a>
-</div>
-
-## Preprint and Manuscript Under Review
-
-1. **Roy, S.** - *The Compiler May Read It, the Agent May Not: Keeping Part of a Research Code Away from a Coding Agent*, arXiv preprint, 2026; under review at **Computing in Science & Engineering**. [arXiv:2609.35557](https://arxiv.org/abs/2609.35557)
-2. **Roy, S.**, Seshadri, P., Nguyen, Y.T., Okafor, C., & Udaykumar, H.S. - *Simulation of Impact-to-Shock-to-Detonation in Multi-Material Mixtures Using Sharp-Interface Techniques*, submitted to **Shock Waves**, 2026.
-
-## Peer-Reviewed Journals
-
-1. Beerman, J.T., **Roy, S.**, Udaykumar, H.S., Baek, S.S. - *Rethinking Network Depth: Physics-Aware Deformable Convolutions for Strategic Learning of Nonlinear Flow Dynamics*, **APL Machine Learning** 4(4), 046104, 2026. Open access. [doi:10.1063/5.0350030](https://doi.org/10.1063/5.0350030)
-2. Okafor, C., Seshadri, P.K., **Roy, S.**, & Udaykumar, H.S. - *High-order Eulerian Sharp Interface Numerical Techniques for Micro- to Macro-Scale Simulation of Shocked Energetic Materials*, **Shock Waves** 36, article 18, 2026. Open access. [doi:10.1007/s00193-026-01270-8](https://doi.org/10.1007/s00193-026-01270-8)
-3. **Roy, S.**, Seshadri, P.K., Okafor, C., Johnson, B.P., & Udaykumar, H.S. - *High-Fidelity Simulations of Shock Initiation of an Energetic Crystal-Binder System Due to Flyer Impact*, **Shock Waves** 36(2), 2026. [doi:10.1007/s00193-025-01260-2](https://doi.org/10.1007/s00193-025-01260-2)
-4. Fang, I., **Roy, S.**, Nguyen, P.C.H., Baek, S.S., Udaykumar, H.S. - *Heterogeneous Energetic Material Damage Simulator (HEDS): A Deep Learning Approach to Simulate Damage-Sensitivity Linkages*, **APL Machine Learning** 3(2), 2025. [doi:10.1063/5.0257683](https://doi.org/10.1063/5.0257683)
-5. **Roy, S.**, Johnson, B.P., Zhou, X., Nguyen, Y.T.H., Dlott, D.D., & Udaykumar, H.S. - *Hot Spot Ignition and Growth from Tandem Micro-Scale Simulations and Experiments on Plastic-Bonded Explosives*, **Journal of Applied Physics** 131(20), 2022. [doi:10.1063/5.0085356](https://doi.org/10.1063/5.0085356)
-6. **Roy, S.**, Sandhu, J.P.S., Ghosh, S. - *Drag Reduction in Transonic Shock-Wave/Boundary-Layer Interaction Using Porous Medium: A Computational Study*, **Shock Waves** 31(2), 117-132, 2021. [doi:10.1007/s00193-021-01009-7](https://doi.org/10.1007/s00193-021-01009-7)
-7. **Roy, S.**, Subramaniam, K., Ghosh, S. - *Positioning of Normal Shock in a Novel Constant-Area Test Section: A Numerical Study*, **AIAA Journal** 57(12), 5582-5587, 2019. [doi:10.2514/1.J057834](https://doi.org/10.2514/1.J057834)
-8. **Roy, S.**, Gopalapillai, R. - *An Analytical Model for Asymmetric Mach Reflection Configuration in Steady Flows*, **Journal of Fluid Mechanics** 863, 242-268, 2019. [doi:10.1017/jfm.2018.945](https://doi.org/10.1017/jfm.2018.945)
-
-## Conference Proceedings
-
-9. **Roy, S.**, Rajesh, G. - *Analytical Prediction of Mach Stem Height for Asymmetric Wedge Reflection in 2-D Steady Flows*, **31st International Symposium on Shock Waves 1**, Springer, Cham, 2019. [doi:10.1007/978-3-319-91020-8_102](https://doi.org/10.1007/978-3-319-91020-8_102)
-10. Sahoo, A., Ghosh, S., & **Roy, S.** - *Transonic flow past a porous medium: effect of porosity*, **AIAA Aviation 2019 Forum**, AIAA 2019-3076, 2019. [doi:10.2514/6.2019-3076](https://doi.org/10.2514/6.2019-3076)
-11. Sahoo, A., **Roy, S.**, Ghosh, S. - *Numerical Investigation of Transonic Flow over Porous Medium Using Immersed Boundary Method*, **2018 Applied Aerodynamics Conference**, AIAA 2018-3339, 2018. [doi:10.2514/6.2018-3339](https://doi.org/10.2514/6.2018-3339)
-12. **Roy, S.**, Subramaniam, K., Ghosh, S. - *Passive control of normal-shock-wave/boundary-layer interaction using porous medium: computational study*, **35th AIAA Applied Aerodynamics Conference**, AIAA 2017-3912, 2017. [doi:10.2514/6.2017-3912](https://doi.org/10.2514/6.2017-3912)
-
-## Selected Presentations
-
-- **Roy, S.**, Seshadri, P.K., Fang, I., Fuhrmeister, J., & Udaykumar, H.S. - *SCIMITAR3D-V2.0: A versatile high-order accurate sharp-interface framework for compressible multi-material reactive simulations of heterogeneous energetic materials*, **APS SCCM 2025**.
-- **Roy, S.**, Okafor, C., Seshadri, P.K., & Udaykumar, H.S. - *High-fidelity mesoscale calculations of shock initiation in HMX-based PBXs*, **Energetic Materials, Gordon Research Conference**, 2024.
-- **Roy, S.** - *A study of reaction growth-rate and burn-front velocity in PBXs through interface-resolved reactive simulations and experiments*, **7th International Symposium on Energetic Materials and Their Applications (ISEM)**, Tokyo, Japan, 2021. *Excellent Presentation Award.*
+```{=html}
+<p class="link-row"><a href="https://scholar.google.com/citations?user=bvv9o2cAAAAJ&hl=en">Google Scholar &rarr;</a><a href="https://orcid.org/0000-0002-9361-5367">ORCID &rarr;</a><a href="cv.html">Resume &rarr;</a></p>
+<h2 class="pub-group">Preprint and Manuscript Under Review</h2>
+<ol class="pub-list">
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">The Compiler May Read It, the Agent May Not: Keeping Part of a Research Code Away from a Coding Agent</p>
+      <p class="pub-authors"><strong>Roy, S.</strong></p>
+      <p class="pub-venue">arXiv preprint, 2026; under review at <em>Computing in Science &amp; Engineering</em></p>
+      <p class="link-row"><a href="https://arxiv.org/abs/2609.35557">arXiv:2609.35557</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">Simulation of Impact-to-Shock-to-Detonation in Multi-Material Mixtures Using Sharp-Interface Techniques</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Seshadri, P., Nguyen, Y.T., Okafor, C., &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue">submitted to <em>Shock Waves</em>, 2026</p>
+    </div>
+  </li>
+</ol>
+<h2 class="pub-group">Peer-Reviewed Journals</h2>
+<ol class="pub-list">
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">Rethinking Network Depth: Physics-Aware Deformable Convolutions for Strategic Learning of Nonlinear Flow Dynamics</p>
+      <p class="pub-authors">Beerman, J.T., <strong>Roy, S.</strong>, Udaykumar, H.S., Baek, S.S.</p>
+      <p class="pub-venue"><em>APL Machine Learning</em> 4(4), 046104, 2026</p>
+      <p class="pub-note">Open access.</p>
+      <p class="link-row"><a href="https://doi.org/10.1063/5.0350030">doi:10.1063/5.0350030</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">High-order Eulerian Sharp Interface Numerical Techniques for Micro- to Macro-Scale Simulation of Shocked Energetic Materials</p>
+      <p class="pub-authors">Okafor, C., Seshadri, P.K., <strong>Roy, S.</strong>, &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>Shock Waves</em> 36, article 18, 2026</p>
+      <p class="pub-note">Open access.</p>
+      <p class="link-row"><a href="https://doi.org/10.1007/s00193-026-01270-8">doi:10.1007/s00193-026-01270-8</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2026</div>
+    <div class="pub-body">
+      <p class="pub-title">High-Fidelity Simulations of Shock Initiation of an Energetic Crystal-Binder System Due to Flyer Impact</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Seshadri, P.K., Okafor, C., Johnson, B.P., &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>Shock Waves</em> 36(2), 2026</p>
+      <p class="link-row"><a href="https://doi.org/10.1007/s00193-025-01260-2">doi:10.1007/s00193-025-01260-2</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2025</div>
+    <div class="pub-body">
+      <p class="pub-title">Heterogeneous Energetic Material Damage Simulator (HEDS): A Deep Learning Approach to Simulate Damage-Sensitivity Linkages</p>
+      <p class="pub-authors">Fang, I., <strong>Roy, S.</strong>, Nguyen, P.C.H., Baek, S.S., Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>APL Machine Learning</em> 3(2), 2025</p>
+      <p class="link-row"><a href="https://doi.org/10.1063/5.0257683">doi:10.1063/5.0257683</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2022</div>
+    <div class="pub-body">
+      <p class="pub-title">Hot Spot Ignition and Growth from Tandem Micro-Scale Simulations and Experiments on Plastic-Bonded Explosives</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Johnson, B.P., Zhou, X., Nguyen, Y.T.H., Dlott, D.D., &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>Journal of Applied Physics</em> 131(20), 2022</p>
+      <p class="link-row"><a href="https://doi.org/10.1063/5.0085356">doi:10.1063/5.0085356</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2021</div>
+    <div class="pub-body">
+      <p class="pub-title">Drag Reduction in Transonic Shock-Wave/Boundary-Layer Interaction Using Porous Medium: A Computational Study</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Sandhu, J.P.S., Ghosh, S.</p>
+      <p class="pub-venue"><em>Shock Waves</em> 31(2), 117-132, 2021</p>
+      <p class="link-row"><a href="https://doi.org/10.1007/s00193-021-01009-7">doi:10.1007/s00193-021-01009-7</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2019</div>
+    <div class="pub-body">
+      <p class="pub-title">Positioning of Normal Shock in a Novel Constant-Area Test Section: A Numerical Study</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Subramaniam, K., Ghosh, S.</p>
+      <p class="pub-venue"><em>AIAA Journal</em> 57(12), 5582-5587, 2019</p>
+      <p class="link-row"><a href="https://doi.org/10.2514/1.J057834">doi:10.2514/1.J057834</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2019</div>
+    <div class="pub-body">
+      <p class="pub-title">An Analytical Model for Asymmetric Mach Reflection Configuration in Steady Flows</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Gopalapillai, R.</p>
+      <p class="pub-venue"><em>Journal of Fluid Mechanics</em> 863, 242-268, 2019</p>
+      <p class="link-row"><a href="https://doi.org/10.1017/jfm.2018.945">doi:10.1017/jfm.2018.945</a></p>
+    </div>
+  </li>
+</ol>
+<h2 class="pub-group">Conference Proceedings</h2>
+<ol class="pub-list">
+  <li class="pub-entry">
+    <div class="pub-year">2019</div>
+    <div class="pub-body">
+      <p class="pub-title">Analytical Prediction of Mach Stem Height for Asymmetric Wedge Reflection in 2-D Steady Flows</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Rajesh, G.</p>
+      <p class="pub-venue"><em>31st International Symposium on Shock Waves 1</em>, Springer, Cham, 2019</p>
+      <p class="link-row"><a href="https://doi.org/10.1007/978-3-319-91020-8_102">doi:10.1007/978-3-319-91020-8_102</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2019</div>
+    <div class="pub-body">
+      <p class="pub-title">Transonic flow past a porous medium: effect of porosity</p>
+      <p class="pub-authors">Sahoo, A., Ghosh, S., &amp; <strong>Roy, S.</strong></p>
+      <p class="pub-venue"><em>AIAA Aviation 2019 Forum</em>, AIAA 2019-3076, 2019</p>
+      <p class="link-row"><a href="https://doi.org/10.2514/6.2019-3076">doi:10.2514/6.2019-3076</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2018</div>
+    <div class="pub-body">
+      <p class="pub-title">Numerical Investigation of Transonic Flow over Porous Medium Using Immersed Boundary Method</p>
+      <p class="pub-authors">Sahoo, A., <strong>Roy, S.</strong>, Ghosh, S.</p>
+      <p class="pub-venue"><em>2018 Applied Aerodynamics Conference</em>, AIAA 2018-3339, 2018</p>
+      <p class="link-row"><a href="https://doi.org/10.2514/6.2018-3339">doi:10.2514/6.2018-3339</a></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2017</div>
+    <div class="pub-body">
+      <p class="pub-title">Passive control of normal-shock-wave/boundary-layer interaction using porous medium: computational study</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Subramaniam, K., Ghosh, S.</p>
+      <p class="pub-venue"><em>35th AIAA Applied Aerodynamics Conference</em>, AIAA 2017-3912, 2017</p>
+      <p class="link-row"><a href="https://doi.org/10.2514/6.2017-3912">doi:10.2514/6.2017-3912</a></p>
+    </div>
+  </li>
+</ol>
+<h2 class="pub-group">Selected Presentations</h2>
+<ol class="pub-list">
+  <li class="pub-entry">
+    <div class="pub-year">2025</div>
+    <div class="pub-body">
+      <p class="pub-title">SCIMITAR3D-V2.0: A versatile high-order accurate sharp-interface framework for compressible multi-material reactive simulations of heterogeneous energetic materials</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Seshadri, P.K., Fang, I., Fuhrmeister, J., &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>APS SCCM 2025</em></p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2024</div>
+    <div class="pub-body">
+      <p class="pub-title">High-fidelity mesoscale calculations of shock initiation in HMX-based PBXs</p>
+      <p class="pub-authors"><strong>Roy, S.</strong>, Okafor, C., Seshadri, P.K., &amp; Udaykumar, H.S.</p>
+      <p class="pub-venue"><em>Energetic Materials, Gordon Research Conference</em>, 2024</p>
+    </div>
+  </li>
+  <li class="pub-entry">
+    <div class="pub-year">2021</div>
+    <div class="pub-body">
+      <p class="pub-title">A study of reaction growth-rate and burn-front velocity in PBXs through interface-resolved reactive simulations and experiments</p>
+      <p class="pub-authors"><strong>Roy, S.</strong></p>
+      <p class="pub-venue"><em>7th International Symposium on Energetic Materials and Their Applications (ISEM)</em>, Tokyo, Japan, 2021</p>
+      <p class="pub-note"><em>Excellent Presentation Award.</em></p>
+    </div>
+  </li>
+</ol>
+```
 
 For the complete presentation list, see the downloadable resume.
