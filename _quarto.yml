@@ -34,8 +34,12 @@ website:
   navbar:
     title: false
     logo:
-      light: assets/wordmark.svg
-      dark: assets/wordmark-dark.svg
+      light:
+        path: assets/wordmark.svg
+        alt: "Home"
+      dark:
+        path: assets/wordmark-dark.svg
+        alt: "Home"
     logo-alt: "Home"
     pinned: true
     left:
