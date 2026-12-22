@@ -1,25 +1,27 @@
 ---
 title: "SCIMITAR3D Solver Development"
 summary: "Sharp-interface, multi-material reactive-flow simulation for heterogeneous energetic materials."
+label: "Numerical methods · Multi-material solver"
 ---
 
-::: {.figure-pair}
-::: {.wide-media}
+::: {.column-margin}
+**Role:** Multi-material extension contributor &mdash; helped integrate fifth-order WENO reconstruction and Riemann-based ghost-fluid coupling; lead author on the validation paper (*High-Fidelity Simulations&hellip;*, **Shock Waves** 2026).
+:::
+
+::: {.column-page}
 ```{=html}
-<video autoplay loop muted playsinline aria-label="Time evolution of the SCIMITAR3D temperature field for the same single-HMX-crystal flyer-impact shock initiation. The flyer strikes from the top, the crystal compresses and shears, a pore collapses, shear bands fan out from the collapse site, and hotspots emerge and grow as the simulation advances.">
-  <source src="../assets/shock-pore-collapse.mp4" type="video/mp4">
-</video>
-<div class="caption">Time evolution of the same simulation. Temperature field through flyer impact, pore collapse, shear-band formation, and hotspot growth &mdash; the dynamics that the static snapshot captures only at the single t = 7.5 ns instant.</div>
+<figure class="plate">
+  <video controls preload="none" playsinline poster="../assets/posters/shock-pore-collapse.jpg" aria-label="Time evolution of the SCIMITAR3D temperature field for the same single-HMX-crystal flyer-impact shock initiation. The flyer strikes from the top, the crystal compresses and shears, a pore collapses, shear bands fan out from the collapse site, and hotspots emerge and grow as the simulation advances.">
+    <source src="../assets/shock-pore-collapse.mp4" type="video/mp4">
+  </video>
+  <figcaption>Time evolution of the same simulation. Temperature field through flyer impact, pore collapse, shear-band formation, and hotspot growth &mdash; the dynamics that the static snapshot captures only at the single t = 7.5 ns instant.</figcaption>
+</figure>
 ```
 :::
 
-::: {.wide-media}
-![](../assets/Highres_crystal.jpg){fig-alt="Three-panel SCIMITAR3D snapshot at 7.5 ns of a flyer-impact shock initiation simulation. Left: Schlieren visualization showing the explicit Al flyer, Estane binder, and HMX crystal geometry with a 10 micrometre scale bar. Right top: von Mises strain showing shear bands and a collapsing pore. Right bottom: temperature contours showing hotspot growth at the same time."}
-<div class="caption">SCIMITAR3D snapshot at t = 7.5 ns of a flyer-impact shock initiation on a single HMX crystal in Estane binder. The Schlieren panel (left) shows the full Al-flyer / binder / HMX-crystal geometry with a 10 &micro;m scale bar; the right-column panels are analytical zooms of the red-boxed region &mdash; vM strain (top) revealing shear-band networks and a collapsing pore, and temperature (bottom) showing hotspot growth localized at the collapsing pore.</div>
+::: {.column-page}
+![SCIMITAR3D snapshot at t = 7.5 ns of a flyer-impact shock initiation on a single HMX crystal in Estane binder. The Schlieren panel (left) shows the full Al-flyer / binder / HMX-crystal geometry with a 10 &micro;m scale bar; the right-column panels are analytical zooms of the red-boxed region &mdash; vM strain (top) revealing shear-band networks and a collapsing pore, and temperature (bottom) showing hotspot growth localized at the collapsing pore.](../assets/Highres_crystal.jpg){fig-alt="Three-panel SCIMITAR3D snapshot at 7.5 ns of a flyer-impact shock initiation simulation. Left: Schlieren visualization showing the explicit Al flyer, Estane binder, and HMX crystal geometry with a 10 micrometre scale bar. Right top: von Mises strain showing shear bands and a collapsing pore. Right bottom: temperature contours showing hotspot growth at the same time."}
 :::
-:::
-
-**Role:** Multi-material extension contributor &mdash; helped integrate fifth-order WENO reconstruction and Riemann-based ghost-fluid coupling; lead author on the validation paper (*High-Fidelity Simulations&hellip;*, **Shock Waves** 2026).
 
 ## Problem
 
@@ -51,3 +53,10 @@ Simulation predictions were validated against experimental observations from col
 - **Roy**, Seshadri, Okafor, Johnson, Udaykumar &mdash; *High-Fidelity Simulations of Shock Initiation of an Energetic Crystal&ndash;Binder System Due to Flyer Impact*, **Shock Waves** 36(2), 2026 ([doi:10.1007/s00193-025-01260-2](https://doi.org/10.1007/s00193-025-01260-2)).
 - Talk: *SCIMITAR3D-V2.0*, APS SCCM 2025.
 - *Code: SCIMITAR3D is group-internal (Udaykumar lab, University of Iowa); access by inquiry.*
+
+```{=html}
+<nav class="project-nav" aria-label="Projects">
+  <a class="project-prev" href="physics-aware-ml.html"><span class="nav-label">Previous</span><span class="nav-title">Physics-aware ML benchmarks</span></a>
+  <a class="project-next" href="hpc-dns-campaigns.html"><span class="nav-label">Next</span><span class="nav-title">Production HPC campaigns</span></a>
+</nav>
+```

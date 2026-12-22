@@ -51,7 +51,7 @@ website:
         href: contact.qmd
   page-footer:
     left: "Copyright 2026 S Roy"
-    center: "[LinkedIn](https://www.linkedin.com/in/shobhan-roy) · [GitHub](https://github.com/ShoRoy) · [Resume (PDF)](assets/Resume.pdf)"
+    center: "[LinkedIn](https://www.linkedin.com/in/shobhan-roy) · [GitHub](https://github.com/ShoRoy) · [Resume (PDF)](/assets/Resume.pdf)"
     right: "Built with Quarto &middot; AI-assisted (Claude Code + VS Code Agent Mode)"
   open-graph: false
   twitter-card: false

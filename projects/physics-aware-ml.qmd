@@ -55,3 +55,9 @@ D-PARC addresses the architectural side; the harder long-game in this space is *
 - Code: [github.com/JackBeerman/D-PARC](https://github.com/JackBeerman/D-PARC) (paper code).
 - Code: [github.com/baeklab/PARCtorch](https://github.com/baeklab/PARCtorch) (Baek lab; PARC family and D-PARC implementations).
 - Related dataset / pipeline: see the [HEDS framework](heds.qmd) and [HPC campaigns](hpc-dns-campaigns.qmd) projects.
+
+```{=html}
+<nav class="project-nav" aria-label="Projects">
+  <a class="project-next" href="scimitar3d.html"><span class="nav-label">Next</span><span class="nav-title">SCIMITAR3D solver development</span></a>
+</nav>
+```

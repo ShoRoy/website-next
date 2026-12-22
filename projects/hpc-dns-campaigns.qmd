@@ -1,18 +1,23 @@
 ---
 title: "Production HPC Campaigns: Mesoscale Shock Initiation"
 summary: "Microstructure-resolved reactive simulations on DoD HPC systems, sized so that hotspot statistics actually converge."
+label: "Production simulation · Shock-to-detonation"
 ---
 
-::: {.wide-media}
-```{=html}
-<video autoplay loop muted playsinline style="max-width: 100%; max-height: 75vh; height: auto; display: block; margin: 0 auto;" aria-label="Time evolution of a production-scale SCIMITAR3D shock-to-detonation simulation: the shock wave propagates through a multi-crystal HMX-binder microstructure with reacted regions emerging at hotspots and growing as the burn-front advances.">
-  <source src="../assets/DNS_PBX.mp4" type="video/mp4">
-</video>
-<div class="caption">Time evolution of a production-scale SCIMITAR3D shock-to-detonation simulation on a multi-crystal HMX-Estane microstructure (20 &micro;m scale bar). The flyer-driven shock enters from the top; reacted regions (red) emerge at hotspots and grow as the burn front propagates downward through the heterogeneous domain.</div>
-```
+::: {.column-margin}
+**Role:** Sole simulation lead (PhD and postdoc); validation in partnership with UIUC (Dlott group) and Los Alamos National Laboratory.
 :::
 
-**Role:** Sole simulation lead (PhD and postdoc); validation in partnership with UIUC (Dlott group) and Los Alamos National Laboratory.
+::: {.column-page}
+```{=html}
+<figure class="plate">
+  <video controls preload="none" playsinline style="max-width: 100%; max-height: 75vh; height: auto; display: block; margin: 0 auto;" poster="../assets/posters/DNS_PBX.jpg" aria-label="Time evolution of a production-scale SCIMITAR3D shock-to-detonation simulation: the shock wave propagates through a multi-crystal HMX-binder microstructure with reacted regions emerging at hotspots and growing as the burn-front advances.">
+    <source src="../assets/DNS_PBX.mp4" type="video/mp4">
+  </video>
+  <figcaption>Time evolution of a production-scale SCIMITAR3D shock-to-detonation simulation on a multi-crystal HMX-Estane microstructure (20 &micro;m scale bar). The flyer-driven shock enters from the top; reacted regions (red) emerge at hotspots and grow as the burn front propagates downward through the heterogeneous domain.</figcaption>
+</figure>
+```
+:::
 
 ## Problem
 
@@ -45,3 +50,10 @@ Campaigns were tied to experiments and collaborator observations from UIUC (Dlot
 - **Roy**, Seshadri, Okafor, Johnson, Udaykumar &mdash; *High-Fidelity Simulations of Shock Initiation of an Energetic Crystal&ndash;Binder System Due to Flyer Impact*, **Shock Waves** 36(2), 2026. [doi:10.1007/s00193-025-01260-2](https://doi.org/10.1007/s00193-025-01260-2)
 - **Roy**, Johnson, Zhou, Nguyen, Dlott, Udaykumar &mdash; *Hot Spot Ignition and Growth from Tandem Micro-Scale Simulations and Experiments on Plastic-Bonded Explosives*, **Journal of Applied Physics** 131(20), 2022. [doi:10.1063/5.0085356](https://doi.org/10.1063/5.0085356)
 - *Code & data: SCIMITAR3D solver is group-internal (Udaykumar lab, UIowa); DNS datasets are reused as ground-truth benchmarks for downstream physics-aware ML.*
+
+```{=html}
+<nav class="project-nav" aria-label="Projects">
+  <a class="project-prev" href="scimitar3d.html"><span class="nav-label">Previous</span><span class="nav-title">SCIMITAR3D solver development</span></a>
+  <a class="project-next" href="heds.html"><span class="nav-label">Next</span><span class="nav-title">HEDS framework</span></a>
+</nav>
+```

@@ -104,7 +104,7 @@ main ul p, main ol p { text-align: inherit; }
 main ul, main ol, figcaption, .label-line, .lead,
 h1, h2, h3, h4,
 .work-summary, .pub-title, .pub-authors, .pub-venue, .pub-note, .pub-year,
-.column-margin p, .aside p, .link-row, .actions {
+.column-margin p, .aside p, .link-row {
   text-align: left;
   hyphens: none;
   -webkit-hyphens: none;
@@ -250,21 +250,21 @@ h2.section-head::before {
 
 /* ---------- 4. link row ---------- */
 
-.link-row, .actions {
+.link-row {
   font-family: var(--font-label);
   font-size: 13px;
   line-height: 1.4;
 }
-.link-row a, .actions a {
+.link-row a {
   display: inline-block;
   padding: 2px 2px;
   text-decoration: underline;
 }
 @media (pointer: coarse) {
-  .link-row a, .actions a { padding: 13px 2px; }   /* 44px tap targets on touch screens */
+  .link-row a { padding: 13px 2px; }   /* 44px tap targets on touch screens */
 }
 .pub-body .link-row, .work-body .link-row { margin: 4px 0 0; }
-.link-row a + a::before, .actions a + a::before {
+.link-row a + a::before {
   content: "·";
   display: inline-block;
   margin: 0 0.6em 0 0.4em;
@@ -366,7 +366,9 @@ h2.section-head::before {
   max-width: 100%;
   height: auto;
 }
-.plate video { display: block; width: 100%; }
+/* width from the poster, never taller than 75% of the screen (a near-square video at page width
+   would fill the screen) */
+.plate video { display: block; width: auto; max-width: 100%; max-height: 75vh; margin: 0 auto; }
 figcaption {
   font-size: 15px;
   line-height: 1.45;
@@ -449,31 +451,117 @@ table tbody tr:last-child th, table tbody tr:last-child td {
   border-bottom: none;
 }
 
-/* ---------- 12. old markup (unstyled pages, until M4) ---------- */
+/* ---------- 13. project navigation ---------- */
 
-.button {
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-/* Old markup on pages not yet moved (cv, contact): Bootstrap's own .grid is a
-   12-column CSS grid and .card a bordered box, which squeezed each card into one
-   column. Stack the cards as plain entries with a hairline between them. */
-main .grid { display: block; margin: 16px 0 24px; }
-main .grid > .card {
-  display: block;
-  background: none;
-  border: 0;
-  border-radius: 0;
+.project-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
   border-top: 1px solid var(--rule);
-  padding: 20px 0;
-  margin: 0;
-  color: inherit;
+  margin-top: 64px;
+  padding-top: 24px;
 }
-main .grid > .card:first-child { border-top: 0; padding-top: 4px; }
-main .grid > .card > h3:first-child { margin-top: 0; }
-.hero, .feature, .focus-strip { margin-bottom: 16px; }
+.project-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  max-width: 48%;
+}
+.project-nav a:hover .nav-title { text-decoration: underline; }
+.project-next { margin-left: auto; text-align: right; }
+.nav-label {
+  display: block;
+  font-family: var(--font-label);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.nav-title { font-size: 17px; }
+@media (max-width: 779.98px) {
+  .project-nav { flex-direction: column; }
+  .project-nav a { max-width: none; }
+  .project-next { margin-left: 0; text-align: left; }
+}
 
+/* ---------- 14. click-to-play talk (research) ---------- */
+
+.video-facade-wrap { margin: 24px 0; }
+.video-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  cursor: pointer;
+}
+.video-facade > img,
+.video-facade > iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  object-fit: cover;
+}
+.video-facade > .play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--ink);
+  opacity: 0.85;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.video-facade > .play-icon::before {
+  content: "";
+  width: 0;
+  height: 0;
+  margin-left: 4px;
+  border-left: 16px solid var(--paper);
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+}
+.video-facade:hover > .play-icon,
+.video-facade:focus-visible > .play-icon { opacity: 1; }
+.video-facade:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.video-facade.playing > .play-icon { display: none; }
+
+/* ---------- 15. same reading column on every page ---------- */
+/* Quarto gives a page without margin content the class fullcontent and a grid
+   without the margin column, so its text sits about 90px right of a page with
+   margin notes. These rules give fullcontent pages the margin-bearing grid
+   (the values are Quarto 1.9's own for body .page-columns at these widths;
+   recheck them after a Quarto upgrade). Phones (< 768px) are not touched. */
+@media (min-width: 992px) {
+  html body.fullcontent:not(.floating):not(.docked) .page-columns {
+    grid-template-columns:
+      [screen-start] 1.5em [screen-start-inset] 5fr
+      [page-start page-start-inset] 35px [body-start-outset] 35px
+      [body-start] 1.5em [body-content-start] minmax(500px, calc(730px - 3em))
+      [body-content-end] 1.5em [body-end] 36.4px [body-end-outset] minmax(78px, 150.8px)
+      [page-end-inset] 36.4px [page-end] 5fr [screen-end-inset] 1.5em [screen-end];
+  }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  html body.fullcontent:not(.floating):not(.docked) .page-columns {
+    grid-template-columns:
+      [screen-start] 1.5em [screen-start-inset page-start page-start-inset body-start-outset] 5fr
+      [body-start] 1.5em [body-content-start] minmax(500px, calc(680px - 3em))
+      [body-content-end] 1.5em [body-end] 36.4px [body-end-outset] minmax(78px, 150.8px)
+      [page-end-inset] 36.4px [page-end] 5fr [screen-end-inset] 1.5em [screen-end];
+  }
+}
 /* ---------- phone (< 780px) ---------- */
 
 @media (max-width: 779.98px) {

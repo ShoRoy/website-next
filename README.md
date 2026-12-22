@@ -25,7 +25,6 @@ Output lives in `_site/` and is git-ignored.
 _quarto.yml             # site config, navbar, theme, metadata
 styles/                 # theme: common.scss (shared rules, fonts), light.scss, dark.scss
 _partials/              # title-block.html (label line, title, summary)
-styles.css              # previous stylesheet, no longer loaded; kept until every page is moved
 index.qmd               # home (opening with Fig. 0, featured works, selected pubs)
 research.qmd            # research-area narrative
 publications.qmd        # full publication list with profile strip

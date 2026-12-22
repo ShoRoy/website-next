@@ -3,27 +3,20 @@ title: "Resume"
 description: "Education, awards, teaching, and a downloadable resume."
 ---
 
-::: {.two-col}
-::: {}
 I am a computational scientist and scientific machine learning researcher working on multiphysics solvers, GPU and high-performance computing, and physics-aware machine learning.
 
 My work spans solver development, production simulation campaigns on large HPC systems, the benchmarks that neural surrogates are judged against, and, more recently, GPU porting and agentic workflows for simulation. The applications so far have been high-speed flows and material response under extreme loading.
 
-<div class="actions">
-  <a class="button primary" href="assets/Resume.pdf" download="Resume_SRoy.pdf">Download Resume</a>
-  <a class="button" href="publications.qmd">Publications</a>
-</div>
-:::
+<p class="link-row"><a href="assets/Resume.pdf" download="Resume_SRoy.pdf">Download Resume</a><a href="publications.qmd">Publications</a></p>
 
-::: {.callout}
-### Current Focus
+::: {.column-margin}
+**Current Focus**
 
 - GPU porting and scaling of multiphysics solvers
 - Physics-aware surrogate modeling and its benchmarks
 - Agentic workflows for simulation
 - Microstructure-resolved simulation
 - Verification and validation at HPC scale
-:::
 :::
 
 ## Highlights
@@ -36,12 +29,12 @@ My work spans solver development, production simulation campaigns on large HPC s
 
 ## Education
 
-**PhD, Mechanical Engineering** &mdash; University of Iowa, May 2025 &middot; GPA 4.0/4.0
-Advisor: Prof. H.S. Udaykumar
+**PhD, Mechanical Engineering** &mdash; University of Iowa, May 2025 &middot; GPA 4.0/4.0\
+Advisor: Prof. H.S. Udaykumar\
 *Dissertation: "A versatile framework for high-fidelity computations of high-speed reactive multi-material dynamics."*
 
-**MS (Research), Aerospace Engineering** &mdash; Indian Institute of Technology Madras, June 2019
-Advisors: Prof. Santanu Ghosh & Prof. G. Rajesh
+**MS (Research), Aerospace Engineering** &mdash; Indian Institute of Technology Madras, June 2019\
+Advisors: Prof. Santanu Ghosh & Prof. G. Rajesh\
 *Thesis: "Investigation of Drag Reduction using a Porous Medium for a Normal-Shock / Boundary-Layer Interaction."*
 
 **BTech, Mechanical Engineering** &mdash; National Institute of Technology Durgapur, May 2015
@@ -62,22 +55,14 @@ Advisors: Prof. Santanu Ghosh & Prof. G. Rajesh
 
 ## Extended research toolkit
 
-::: {.grid}
-::: {.card}
 ### Agentic research workflows
 
 Claude Code with custom skills, hooks and MCP servers; least-privilege permission policies and guard hooks for agents that build and run codes on HPC systems; agent-assisted literature work, from acquisition and semantic search over a paper library to systematic surveys with independent multi-agent reviews and per-reference provenance; a prototype agentic simulation workflow (LLM agents on ALCF inference endpoints); durable context across sessions (versioned conversation threads, structured notes, reusable skills).
-:::
 
-::: {.card}
 ### Open-source tools
 
 [**claude-docker-sandbox**](https://github.com/ShoRoy/claude-docker-sandbox) &mdash; a permission-scoped container that lets a coding agent work on IP-sensitive research code without reading the restricted parts; paper under review at *Computing in Science & Engineering* ([arXiv:2609.35557](https://arxiv.org/abs/2609.35557)). [**lit-fetch-ladder**](https://github.com/ShoRoy/lit-fetch-ladder) &mdash; a Claude Code plugin for agent-run literature surveys, open access first, library login only behind per-batch approval and caps. Contributor to [zotero-mcp](https://github.com/54yyyu/zotero-mcp/commits?author=ShoRoy), an open-source MCP server for Zotero (6k+ GitHub stars): WebDAV attachment upload and setup support, released in v0.16.0 and v0.17.1.
-:::
 
-::: {.card}
 ### Adjacent SciML stack
 
 Conversant with **PINNs**, **FNO**, **DeepONet**, and differentiable simulation &mdash; built through architecture evaluation, collaboration with the UVA Baek group, and the joint PADL course.
-:::
-:::

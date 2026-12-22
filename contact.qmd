@@ -4,26 +4,18 @@ title: "Contact"
 
 I'm open to conversations on project collaborations and role-fit discussions for research positions in industry and academic labs. The fastest path is email.
 
-::: {.grid}
-::: {.card}
 ### Email
 
 [shobhan21 [at] gmail.com](mailto:shobhan21@gmail.com?subject=Website%20inquiry%20%E2%80%94%20)  
 [shobhan-roy [at] uiowa.edu](mailto:shobhan-roy@uiowa.edu?subject=Website%20inquiry%20%E2%80%94%20)
-:::
 
-::: {.card}
 ### Profiles
 
 [LinkedIn](https://www.linkedin.com/in/shobhan-roy)  
 [GitHub](https://github.com/ShoRoy)  
 [Google Scholar](https://scholar.google.com/citations?user=bvv9o2cAAAAJ&hl=en)  
 [ORCID](https://orcid.org/0000-0002-9361-5367)
-:::
 
-::: {.card}
 ### Location
 
 Iowa City, IA, USA
-:::
-:::

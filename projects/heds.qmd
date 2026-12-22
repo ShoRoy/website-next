@@ -1,19 +1,20 @@
 ---
 title: "HEDS Framework"
 summary: "A deep learning and computational mechanics framework for damage-sensitivity linkages in energetic microstructures."
+label: "Generative ML · Mechanics surrogate"
 ---
 
-::: {.wide-media}
-![](../assets/heds-microstructure-ensemble.png){fig-alt="HEDS generative output: one damaged PBX microstructure input on the left, with four CycleGAN-generated variants on the right showing increasing levels of damage."}
-<div class="caption">HEDS generates an ensemble of damaged microstructures from a single input by injecting controlled noise into the CycleGAN component (Fang, **Roy**, et al., [**APL Machine Learning** 3(2), 2025](https://doi.org/10.1063/5.0257683), Fig. 11). The ensemble lets us study how damage level shifts simulation-side response without changing the macroscale geometry.</div>
-:::
-
-::: {.wide-media}
-![](../assets/heds-shock-temperature.png){fig-alt="Temperature contours from SCIMITAR3D shock-initiation simulations of two HEDS-generated PBX 9501 microstructures (low damage and high damage) at t = 0, 5, 10, 15, and 40 ns after a 3.3 km/s flyer impact."}
-<div class="caption">SCIMITAR3D temperature predictions for two HEDS-generated PBX 9501 microstructures with identical macroscale geometry but different damage levels (Fang, **Roy**, et al., [**APL Machine Learning** 3(2), 2025](https://doi.org/10.1063/5.0257683), Fig. 13). Five timesteps (0, 5, 10, 15, 40 ns) after a 3.3 km/s flyer impact; the higher-damage case shifts both hotspot intensity and extent.</div>
-:::
-
+::: {.column-margin}
 **Role:** Simulation and physics-validation lead. ML architecture and training led by collaborators (Fang, Nguyen, Baek).
+:::
+
+::: {.column-page}
+![HEDS generates an ensemble of damaged microstructures from a single input by injecting controlled noise into the CycleGAN component (Fang, **Roy**, et al., [**APL Machine Learning** 3(2), 2025](https://doi.org/10.1063/5.0257683), Fig. 11). The ensemble lets us study how damage level shifts simulation-side response without changing the macroscale geometry.](../assets/heds-microstructure-ensemble.png){fig-alt="HEDS generative output: one damaged PBX microstructure input on the left, with four CycleGAN-generated variants on the right showing increasing levels of damage."}
+:::
+
+::: {.column-page}
+![SCIMITAR3D temperature predictions for two HEDS-generated PBX 9501 microstructures with identical macroscale geometry but different damage levels (Fang, **Roy**, et al., [**APL Machine Learning** 3(2), 2025](https://doi.org/10.1063/5.0257683), Fig. 13). Five timesteps (0, 5, 10, 15, 40 ns) after a 3.3 km/s flyer impact; the higher-damage case shifts both hotspot intensity and extent.](../assets/heds-shock-temperature.png){fig-alt="Temperature contours from SCIMITAR3D shock-initiation simulations of two HEDS-generated PBX 9501 microstructures (low damage and high damage) at t = 0, 5, 10, 15, and 40 ns after a 3.3 km/s flyer impact."}
+:::
 
 ## Problem
 
@@ -40,3 +41,9 @@ Validation asked whether generated microstructures preserved physically meaningf
 
 - Fang, **Roy**, Nguyen, Baek, Udaykumar &mdash; *Heterogeneous Energetic Material Damage Simulator (HEDS)*, **APL Machine Learning** 3(2), 2025. [doi:10.1063/5.0257683](https://doi.org/10.1063/5.0257683)
 - Code: [github.com/ifang0/HEDS](https://github.com/ifang0/HEDS) (collaborator repo, I. Fang et al.).
+
+```{=html}
+<nav class="project-nav" aria-label="Projects">
+  <a class="project-prev" href="hpc-dns-campaigns.html"><span class="nav-label">Previous</span><span class="nav-title">Production HPC campaigns</span></a>
+</nav>
+```
