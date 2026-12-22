@@ -23,6 +23,7 @@ Output lives in `_site/` and is git-ignored.
 
 ```
 _quarto.yml             # site config, navbar, theme, metadata
+CONTENT-GUIDE.md        # how to add a project, publication or section in the templates (not built)
 styles/                 # theme: common.scss (shared rules, fonts), light.scss, dark.scss
 _partials/              # title-block.html (label line, title, summary)
 index.qmd               # home (opening with Fig. 0, featured works, selected pubs)

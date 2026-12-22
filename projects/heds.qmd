@@ -13,7 +13,7 @@ label: "Generative ML · Mechanics surrogate"
 :::
 
 ::: {.column-page}
-![SCIMITAR3D temperature predictions for two HEDS-generated PBX 9501 microstructures with identical macroscale geometry but different damage levels (Fang, **Roy**, et al., [**APL Machine Learning** 3(2), 2025](https://doi.org/10.1063/5.0257683), Fig. 13). Five timesteps (0, 5, 10, 15, 40 ns) after a 3.3 km/s flyer impact; the higher-damage case shifts both hotspot intensity and extent.](../assets/heds-shock-temperature.png){fig-alt="Temperature contours from SCIMITAR3D shock-initiation simulations of two HEDS-generated PBX 9501 microstructures (low damage and high damage) at t = 0, 5, 10, 15, and 40 ns after a 3.3 km/s flyer impact."}
+![SCIMITAR3D temperature predictions for two HEDS-generated PBX 9501 microstructures with identical macroscale geometry but different damage levels (Fang, **Roy**, et al., [**APL Machine Learning** 3(2), 2025](https://doi.org/10.1063/5.0257683), Fig. 13). Five timesteps (0, 5, 10, 15, 40 ns) after a 3.3 km/s flyer impact; the higher-damage case shifts both hotspot intensity and extent.](../assets/heds-shock-temperature.jpg){fig-alt="Temperature contours from SCIMITAR3D shock-initiation simulations of two HEDS-generated PBX 9501 microstructures (low damage and high damage) at t = 0, 5, 10, 15, and 40 ns after a 3.3 km/s flyer impact."}
 :::
 
 ## Problem
